@@ -41,7 +41,7 @@ const PROVIDER_PRESETS: Record<string, { label: string; base_url: string; protoc
     label: "MiniMax",
     base_url: "https://api.minimaxi.com/anthropic",
     protocol: "anthropic",
-    models: ["MiniMax-M2.7", "MiniMax-M2.5", "MiniMax-M2.5-highspeed"],
+    models: ["MiniMax-M2.7", "MiniMax-M2.5", "MiniMax-M2.5-highspeed", "MiniMax-M4"],
   },
   deepseek: {
     label: "DeepSeek",
